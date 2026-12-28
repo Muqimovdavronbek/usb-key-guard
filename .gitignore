@@ -1,0 +1,28 @@
+# Secrets & runtime data (NEVER commit!)
+.env
+data/
+*.log
+
+# Captured webcam photos
+*.jpg
+*.jpeg
+*.png
+!assets/*.png
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
